@@ -3,8 +3,6 @@
 
 **Paper:** [A Patch is More Than a Token](https://arxiv.org/abs/2610.41814)
 
-**Follow-up paper:** [A Patch in a Static Image Can Explain Part of the Future](https://doi.org/10.5281/zenodo.23984040)
-
 PMTT extends a patch representation from one Canonical State to a canonical-centered Representation State Family. Dense Orbital Views expose identity-preserving states of the same image patch. **Observed** retains the Canonical State and sixteen actual Visible States. **Manifold** organizes the same Visible information as a bounded, rank-at-most-eight local geometry within Patch-Level Local Feature Space.
 
 The follow-up work, **PMTT Physics**, investigates whether this static patch-level geometry aligns with subsequent physical evolution. It establishes a connection between static representation structure and future latent dynamics, and investigates how that alignment is organized by current physical state and constraints.
